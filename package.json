@@ -1,0 +1,1 @@
+{ "name": "crypto-advies", "private": true, "type": "module", "scripts": { "test": "node --test" } }
