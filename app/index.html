@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.bitvavo.com; style-src 'self'; script-src 'self'">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Cryptoadvies">
+<meta name="theme-color" content="#0b2239">
+<title>Cryptoadvies</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Cryptoadvies</h1>
+  <p id="stamp">Koersen ophalen…</p>
+  <button id="refresh">Vernieuwen</button>
+</header>
+<main>
+  <section id="summary"></section>
+  <section id="cards"></section>
+  <section class="box">
+    <h2>Transacties uit Coinmerce</h2>
+    <p>Download op coinmerce.io bij <b>Orders</b> het CSV-bestand en kies het hier. Opnieuw importeren telt niets dubbel.</p>
+    <label class="file">CSV-bestand kiezen<input id="file" type="file" accept=".csv,text/csv,text/plain"></label>
+    <div id="preview"></div>
+    <p id="status"></p>
+    <button id="wipe" class="quiet">Alle transacties wissen</button>
+  </section>
+  <p class="small">Geen garantie op winst. De app adviseert niet te verkopen onder +2%, maar een koers kan blijven dalen en je geld lang vastzetten. Koersen komen van Bitvavo; controleer altijd de prijs in Coinmerce. Gerekend met 0,25% handelskosten per order; abonnementskosten (custody €1 per maand) en belasting zijn niet meegerekend. Je gegevens blijven op dit apparaat.</p>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

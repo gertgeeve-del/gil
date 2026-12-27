@@ -1,0 +1,28 @@
+:root { color-scheme: light dark; --bg: #f2f4f7; --card: #fff; --ink: #14202e; --soft: #5d6b7c; --navy: #0b2239; --green: #0a7a43; --amber: #9a5b00; --red: #b3261e; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0d1218; --card: #19212b; --ink: #e8edf3; --soft: #9aa8b8; --green: #4cc38a; --amber: #e2a94f; --red: #ff8a80; } }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.45 -apple-system, system-ui, sans-serif; background: var(--bg); color: var(--ink); }
+header { background: var(--navy); color: #fff; padding: calc(env(safe-area-inset-top) + 12px) 16px 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+h1 { font-size: 1.4rem; margin: 0; flex: 1; }
+h2 { font-size: 1.1rem; margin: 0 0 8px; }
+#stamp { order: 3; width: 100%; margin: 0; font-size: .85rem; opacity: .8; }
+main { padding: 16px; max-width: 1000px; margin: 0 auto; padding-bottom: calc(env(safe-area-inset-bottom) + 24px); }
+#cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.box, .card { background: var(--card); border-radius: 14px; padding: 16px; margin-bottom: 12px; }
+.card { margin: 0; border-top: 6px solid var(--soft); }
+.card.SELL, .card.BUY { border-top-color: var(--green); }
+.card.HOLD { border-top-color: var(--amber); }
+.card.CHECK { border-top-color: var(--red); }
+.advice { font-size: 1.35rem; font-weight: 700; margin: 4px 0 10px; }
+dl { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; margin: 0; }
+dt { color: var(--soft); } dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
+.plus { color: var(--green); } .min { color: var(--red); }
+button, .file, select { font: inherit; min-height: 44px; border-radius: 10px; border: 0; padding: 8px 14px; }
+button, .file { background: #1d5fa8; color: #fff; display: inline-flex; align-items: center; }
+.file input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+button.quiet { background: transparent; color: var(--red); padding-left: 0; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; font-size: .85rem; margin: 8px 0; }
+td, th { border: 1px solid var(--soft); padding: 4px 8px; white-space: nowrap; }
+.pick { display: flex; justify-content: space-between; align-items: center; margin: 6px 0; gap: 12px; }
+.small { color: var(--soft); font-size: .85rem; }
