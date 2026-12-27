@@ -7,7 +7,7 @@ h1 { font-size: 1.4rem; margin: 0; flex: 1; }
 h2 { font-size: 1.1rem; margin: 0 0 8px; }
 #stamp { order: 3; width: 100%; margin: 0; font-size: .85rem; opacity: .8; }
 main { padding: 16px; max-width: 1000px; margin: 0 auto; padding-bottom: calc(env(safe-area-inset-bottom) + 24px); }
-#cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+#cards { display: grid; gap: 12px; margin-bottom: 12px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
 .box, .card { background: var(--card); border-radius: 14px; padding: 16px; margin-bottom: 12px; }
 .card { margin: 0; border-top: 6px solid var(--soft); }
 .card.SELL, .card.BUY { border-top-color: var(--green); }

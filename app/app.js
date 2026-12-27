@@ -3,7 +3,7 @@ import { COINS, DEFAULTS, parseCsv, guessMapping, decimalMark, toTransactions, m
 const API = 'https://api.bitvavo.com/v2';
 const STORE = 'crypto-advies-transacties';
 const $ = (id) => document.getElementById(id);
-const eur = (n) => new Intl.NumberFormat('nl-NL', { style: 'currency', currency: 'EUR', maximumFractionDigits: n < 10 ? 4 : 2 }).format(n);
+const eur = (n) => new Intl.NumberFormat('nl-NL', { style: 'currency', currency: 'EUR', maximumFractionDigits: Math.abs(n) < 10 ? 4 : 2 }).format(n);
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 let market = {};
 
